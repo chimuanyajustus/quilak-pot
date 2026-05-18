@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quilak pot  — Delicious Meals Delivered Fast</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="logo">Real<span>Food</span></div>
+        <nav class="main-nav">
+          <a href="#home">Home</a>
+          <a href="#menu">Menu</a>
+          <a href="#cart" id="cart-link">Cart (<span id="cart-count">0</span>)</a>
+          <a href="#contact">Contact</a>
+          <a href="#" id="login-link">Login</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-overlay">
+          <div class="hero-content container">
+            <h1>Delicious Meals Delivered Fast</h1>
+            <p>Fresh ingredients, crafted by chefs, delivered to your door.</p>
+            <a href="#menu" class="btn primary">Order Now</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="menu" class="container menu-section">
+        <h2>Our Menu</h2>
+        <div class="menu-grid" id="menu-grid">
+          <div class="menu-item" data-id="1" data-name="Margherita Pizza" data-price="9.99" data-img="images/margherita.svg">
+            <img src="images/images4.webp" alt="Margherita Pizza">
+            <div class="menu-body">
+              <h3>Margherita Pizza</h3>
+              <p>Classic pizza with fresh mozzarella and basil.</p>
+                <div class="menu-footer">
+                  <span class="price">$9.99</span>
+                  <button class="btn add-to-cart">Add to Cart</button>
+                </div>
+                <div class="rating" data-id="1">
+                  <div class="stars" data-id="1">
+                    <button data-value="1">★</button>
+                    <button data-value="2">★</button>
+                    <button data-value="3">★</button>
+                    <button data-value="4">★</button>
+                    <button data-value="5">★</button>
+                  </div>
+                  <div class="rating-count muted">(<span class="rating-count-num">0</span>)</div>
+                </div>
+            </div>
+          </div>
+
+          <div class="menu-item" data-id="2" data-name="Cheeseburger" data-price="8.49" data-img="images/cheeseburger.svg">
+            <img src="images/images (1).webp" alt="Cheeseburger">
+            <div class="menu-body">
+              <h3>Cheeseburger</h3>
+              <p>Juicy beef patty with cheddar, lettuce, and tomato.</p>
+              <div class="menu-footer">
+                <span class="price">$8.49</span>
+                <button class="btn add-to-cart">Add to Cart</button>
+              </div>
+              <div class="rating" data-id="2">
+                <div class="stars" data-id="2">
+                  <button data-value="1">★</button>
+                  <button data-value="2">★</button>
+                  <button data-value="3">★</button>
+                  <button data-value="4">★</button>
+                  <button data-value="5">★</button>
+                </div>
+                <div class="rating-count muted">(<span class="rating-count-num">0</span>)</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item" data-id="3" data-name="Caesar Salad" data-price="7.25" data-img="images/caesar.svg">
+            <img src="images/download.jpeg" alt="Caesar Salad">
+            <div class="menu-body">
+              <h3>Caesar Salad</h3>
+              <p>Crisp romaine with parmesan, croutons and tangy dressing.</p>
+              <div class="menu-footer">
+                <span class="price">$7.25</span>
+                <button class="btn add-to-cart">Add to Cart</button>
+              </div>
+              <div class="rating" data-id="3">
+                <div class="stars" data-id="3">
+                  <button data-value="1">★</button>
+                  <button data-value="2">★</button>
+                  <button data-value="3">★</button>
+                  <button data-value="4">★</button>
+                  <button data-value="5">★</button>
+                </div>
+                <div class="rating-count muted">(<span class="rating-count-num">0</span>)</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item" data-id="4" data-name="Sushi Platter" data-price="14.50" data-img="images/sushi.svg">
+            <img src="images/images 2.jpeg" alt="Sushi Platter">
+            <div class="menu-body">
+              <h3>Sushi Platter</h3>
+              <p>Assorted nigiri and rolls — chef selection.</p>
+              <div class="menu-footer">
+                <span class="price">$14.50</span>
+                <button class="btn add-to-cart">Add to Cart</button>
+              </div>
+              <div class="rating" data-id="4">
+                <div class="stars" data-id="4">
+                  <button data-value="1">★</button>
+                  <button data-value="2">★</button>
+                  <button data-value="3">★</button>
+                  <button data-value="4">★</button>
+                  <button data-value="5">★</button>
+                </div>
+                <div class="rating-count muted">(<span class="rating-count-num">0</span>)</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item" data-id="5" data-name="Spicy Ramen" data-price="11.00" data-img="images/ramen.svg">
+            <img src="images/images3.jpeg" alt="Spicy Ramen">
+            <div class="menu-body">
+              <h3>Spicy Ramen</h3>
+              <p>Rich broth with noodles, egg, and chili oil.</p>
+              <div class="menu-footer">
+                <span class="price">$11.00</span>
+                <button class="btn add-to-cart">Add to Cart</button>
+              </div>
+              <div class="rating" data-id="5">
+                <div class="stars" data-id="5">
+                  <button data-value="1">★</button>
+                  <button data-value="2">★</button>
+                  <button data-value="3">★</button>
+                  <button data-value="4">★</button>
+                  <button data-value="5">★</button>
+                </div>
+                <div class="rating-count muted">(<span class="rating-count-num">0</span>)</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-item" data-id="6" data-name="Iced Latte" data-price="3.75" data-img="images/latte.svg">
+            <img src="images/alex.jpeg" alt="Iced Latte">
+            <div class="menu-body">
+              <h3>Iced Latte</h3>
+              <p>Chilled espresso with milk and ice.</p>
+              <div class="menu-footer">
+                <span class="price">$3.75</span>
+                <button class="btn add-to-cart">Add to Cart</button>
+              </div>
+              <div class="rating" data-id="6">
+                <div class="stars" data-id="6">
+                  <button data-value="1">★</button>
+                  <button data-value="2">★</button>
+                  <button data-value="3">★</button>
+                  <button data-value="4">★</button>
+                  <button data-value="5">★</button>
+                </div>
+                <div class="rating-count muted">(<span class="rating-count-num">0</span>)</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <aside id="cart-sidebar" class="cart-sidebar" aria-hidden="true">
+        <div class="cart-header">
+          <h3>Your Cart</h3>
+          <button id="close-cart" class="icon-btn">✕</button>
+        </div>
+        <div id="cart-items" class="cart-items"></div>
+        <div class="cart-summary">
+          <div class="cart-total">Total: $<span id="cart-total">0.00</span></div>
+          <div class="cart-actions">
+            <a href="checkout.html" id="checkout-btn" class="btn primary">Checkout</a>
+          </div>
+        </div>
+      </aside>
+
+      <section id="contact" class="container contact-section">
+        <h2>Contact</h2>
+        <p>Email: hello@realfood.example | Phone: (555) 123-4567</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong>RealFood</strong>
+          <p>123 Food Street, Flavor Town</p>
+        </div>
+        <div>
+          <p>Hours: Mon–Sun 10:00–22:00</p>
+          <div class="socials">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Login modal -->
+    <div id="login-modal" class="modal-backdrop" aria-hidden="true">
+      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="login-title">
+        <h3 id="login-title">Login</h3>
+        <form id="login-form">
+          <label>Email<br><input name="email" type="email" required></label>
+          <label>Password<br><input name="password" type="password" required></label>
+          <div class="actions">
+            <button type="button" id="close-login" class="btn">Cancel</button>
+            <button type="submit" class="btn primary">Login</button>
+          </div>
+        </form>
+        <p class="muted">No account? <a href="register.html" class="link-like">Create one</a></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
